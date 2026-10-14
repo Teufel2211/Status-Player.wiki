@@ -1,28 +1,22 @@
-# StatusMod Wiki
+# Status Player Wiki
 
-StatusMod adds lightweight status tags for players on Minecraft servers and clients.
+Status Player shows a short status text next to player names – in the TAB list and above heads. Examples: `AFK`, `Building`, `Do not disturb`.
 
-Supported loaders and Minecraft versions:
+- No client mod needed: everything runs on the server.
+- Works in singleplayer and on servers.
+- Your status is saved, even after restarts.
 
-| Loader | Versions | Build system |
-|--------|----------|--------------|
-| Fabric | 1.19 - 1.21.11 | Architectury Loom |
-| Fabric | 26.1 - 26.2 | Standalone Loom |
-| Forge | 1.19 - 25.x | Architectury Loom |
-| Forge | 26.1 - 26.2 | Standalone ForgeGradle 7 |
-| NeoForge | 1.21+ | Architectury Loom |
+## Quick start
 
-## Wiki Pages
+**Players:** join a server with the mod, type `/status hello`, done. Your text shows up in TAB.
 
-- [Installation](Installation)
-- [Building](Building)
-- [Compatibility](Compatibility)
-- [Commands](Commands)
-- [Configuration](Configuration)
+**Server owners:** install the mod (see [Installation](Installation)), then optionally connect the [Dashboard](Dashboard) to manage players from a website.
 
-## Quick Summary
+## Pages
 
-- Players can set a custom status and color.
-- Status appears in the player list and name rendering.
-- Status data is stored locally in `config/statusmod/`.
-- All three loaders (Fabric, Forge, NeoForge) are built by the multiversion script.
+- [Installation](Installation) – get the mod running (singleplayer + server)
+- [Commands](Commands) – all commands, explained simply
+- [Configuration](Configuration) – the `config.json` file, in plain words
+- [Dashboard](Dashboard) – optional website: setup, sync, live player list
+- [Compatibility](Compatibility) – which loader and Minecraft version you need
+- [Building](Building) – only for developers who compile the mod themselves
